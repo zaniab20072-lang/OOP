@@ -1,0 +1,6 @@
+11/28/2026 10:12:25 PM The input string '12g' was not in a correct format.     at System.Number.ThrowFormatException[TChar](ReadOnlySpan`1 value)
+   at System.Int32.Parse(String s)
+   at DeaktopApp.Forms.Form1.Calculate() in D:\OOP Lab\DeaktopApp\DeaktopApp\Forms\Form1.cs:line 36
+11/28/2026 10:12:27 PM The input string '12g' was not in a correct format.     at System.Number.ThrowFormatException[TChar](ReadOnlySpan`1 value)
+   at System.Int32.Parse(String s)
+   at DeaktopApp.Forms.Form1.Calculate() in D:\OOP Lab\DeaktopApp\DeaktopApp\Forms\Form1.cs:line 36
