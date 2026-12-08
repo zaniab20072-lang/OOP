@@ -27,6 +27,8 @@ namespace Event_Management_System.cs
                 Console.ForegroundColor = ConsoleColor.White;
                 Console.WriteLine();
 
+                // Adding colors here 
+
                 Console.ForegroundColor = ConsoleColor.Yellow;
                 Console.WriteLine(" 1. Admin or Event Organizer ");
                 Console.WriteLine(" 2. Customer");
