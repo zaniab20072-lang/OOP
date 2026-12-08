@@ -8,6 +8,7 @@ namespace Week_10
 {
     internal class Program
     {
+        // week 10
         static void Main(string[] args)
         {
             AbsoluteGradedCourse course1 = new AbsoluteGradedCourse("Math", 85, "A");
