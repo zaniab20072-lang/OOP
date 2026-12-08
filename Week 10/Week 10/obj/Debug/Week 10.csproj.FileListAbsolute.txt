@@ -1,0 +1,7 @@
+D:\OOP Lab\Week 10\Week 10\obj\Debug\Week 10.csproj.AssemblyReference.cache
+D:\OOP Lab\Week 10\Week 10\obj\Debug\Week 10.csproj.CoreCompileInputs.cache
+D:\OOP Lab\Week 10\Week 10\bin\Debug\Week 10.exe.config
+D:\OOP Lab\Week 10\Week 10\bin\Debug\Week 10.exe
+D:\OOP Lab\Week 10\Week 10\bin\Debug\Week 10.pdb
+D:\OOP Lab\Week 10\Week 10\obj\Debug\Week 10.exe
+D:\OOP Lab\Week 10\Week 10\obj\Debug\Week 10.pdb

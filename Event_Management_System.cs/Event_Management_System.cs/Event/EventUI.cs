@@ -129,8 +129,11 @@ namespace Event_Management_System.cs.Event
             }
             else
             {
-                Console.WriteLine("\n  " + ev.EventID + "\t " + ev.EventName + "\t " + ev.EventDate + "\t "
-                    + ev.TotalSeats + "\t " + ev.TicketPrice + "\t " + ev.RemainingSeats + "\t " + ev.FreeThings);
+                Console.ForegroundColor = ConsoleColor.Magenta;
+                Console.WriteLine("\n  EventID\t EventName\t EventDate\t TotalSeats\t TicketPrice\t RemainingSeats\t FreeThings");
+                Console.ForegroundColor = ConsoleColor.White;
+                Console.WriteLine("\n  " + ev.EventID + "\t\t " + ev.EventName + "\t " + ev.EventDate + "\t "
+                    + ev.TotalSeats + "\t\t " + ev.TicketPrice + "\t\t " + ev.RemainingSeats + "\t\t " + ev.FreeThings);
             }
         }
 
@@ -286,8 +289,13 @@ namespace Event_Management_System.cs.Event
             Console.WriteLine("****************************************************************** ");
             Console.ForegroundColor = ConsoleColor.White;
             Console.WriteLine();
-           
-            
+            List<string> feedbackList = _bookingService.GetAllFeedBack();
+            for (int i = 0; i < feedbackList.Count; i++)
+            {
+                Console.WriteLine(" * " + feedbackList[i]);
+            } 
+
+
         }
 
     }
