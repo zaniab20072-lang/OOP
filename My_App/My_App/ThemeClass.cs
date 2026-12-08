@@ -95,6 +95,7 @@ namespace My_App.Forms
                     e.Graphics.FillRectangle(overlay, r);
                 }
             };
+
             form.Resize += (s, e) =>
             {
                 form.Invalidate();
