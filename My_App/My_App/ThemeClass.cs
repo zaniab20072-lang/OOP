@@ -66,6 +66,7 @@ namespace My_App.Forms
             StyleControls(form, true);
             CenterTitles(form);
         }
+        // for image changes here 
         public static void ApplyOverImage(Form form)
         {
             form.StartPosition = FormStartPosition.CenterScreen;
