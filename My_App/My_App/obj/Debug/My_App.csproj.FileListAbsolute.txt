@@ -1,0 +1,2 @@
+D:\OOP Lab\My_App\My_App\obj\Debug\My_App.csproj.AssemblyReference.cache
+D:\OOP Lab\My_App\My_App\obj\Debug\My_App.csproj.CoreCompileInputs.cache

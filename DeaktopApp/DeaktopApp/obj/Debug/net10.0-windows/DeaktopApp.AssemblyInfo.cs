@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DeaktopApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f0571dc9bcba818298916df8ef10bd9e9334940a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+def95f047d43103a2ffe9e3800442faf63c0f6de")]
 [assembly: System.Reflection.AssemblyProductAttribute("DeaktopApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DeaktopApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
