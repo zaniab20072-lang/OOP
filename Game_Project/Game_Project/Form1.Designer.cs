@@ -37,11 +37,11 @@
             // myPlayer
             // 
             myPlayer.BackColor = Color.Transparent;
-            myPlayer.Image = Properties.Resources.playerShip2_red;
+            myPlayer.Image = Properties.Resources.SpaceShip;
             myPlayer.Location = new Point(392, 365);
             myPlayer.Name = "myPlayer";
             myPlayer.Size = new Size(127, 89);
-            myPlayer.SizeMode = PictureBoxSizeMode.StretchImage;
+            myPlayer.SizeMode = PictureBoxSizeMode.Zoom;
             myPlayer.TabIndex = 0;
             myPlayer.TabStop = false;
             // 

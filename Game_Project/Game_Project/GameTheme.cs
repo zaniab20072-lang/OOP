@@ -10,6 +10,9 @@ namespace Game_Project
         public static void Apply(Form form)
         {
             form.StartPosition = FormStartPosition.CenterScreen;
+            form.BackgroundImageLayout = ImageLayout.Stretch;    // image poore form mein aaye
+            form.FormBorderStyle = FormBorderStyle.FixedSingle;  // size badal kar image na bigre
+            form.MaximizeBox = false;
 
             for (int i = 0; i < form.Controls.Count; i++)
             {
@@ -30,15 +33,15 @@ namespace Game_Project
         private static void StyleButton(Button b)
         {
             b.FlatStyle = FlatStyle.Flat;
-            b.BackColor = Color.FromArgb(0, 229, 255);     // chamakdar cyan
-            b.ForeColor = Color.FromArgb(11, 11, 43);      // gehra text
-            b.Font = new Font("Segoe UI", 16f, FontStyle.Bold);
+            b.BackColor = Color.FromArgb(10, 12, 45);      // gehra neela
+            b.ForeColor = Color.White;
+            b.Font = new Font("Segoe UI", 15f, FontStyle.Bold);
             b.Cursor = Cursors.Hand;
 
-            b.FlatAppearance.BorderColor = Color.White;    // safed kinara
+            b.FlatAppearance.BorderColor = Color.FromArgb(0, 229, 255);   // neon cyan kinara
             b.FlatAppearance.BorderSize = 3;
-            b.FlatAppearance.MouseOverBackColor = Color.FromArgb(255, 214, 0);   // hover par peela
-            b.FlatAppearance.MouseDownBackColor = Color.FromArgb(255, 140, 0);   // dabate waqt narangi
+            b.FlatAppearance.MouseOverBackColor = Color.FromArgb(147, 51, 234);   // hover par purple
+            b.FlatAppearance.MouseDownBackColor = Color.FromArgb(255, 46, 147);   // dabate waqt gulabi
         }
 
         private static void StyleLabel(Label l)

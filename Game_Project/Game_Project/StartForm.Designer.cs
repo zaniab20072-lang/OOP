@@ -35,7 +35,7 @@
             // btnStart
             // 
             btnStart.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnStart.Location = new Point(189, 270);
+            btnStart.Location = new Point(112, 277);
             btnStart.Name = "btnStart";
             btnStart.Size = new Size(164, 37);
             btnStart.TabIndex = 0;
@@ -46,7 +46,7 @@
             // btnClose
             // 
             btnClose.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnClose.Location = new Point(423, 270);
+            btnClose.Location = new Point(464, 277);
             btnClose.Name = "btnClose";
             btnClose.Size = new Size(164, 37);
             btnClose.TabIndex = 1;
@@ -59,7 +59,7 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = Properties.Resources.Sapceshooter;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(732, 422);
             Controls.Add(btnClose);
             Controls.Add(btnStart);
             Name = "StartForm";

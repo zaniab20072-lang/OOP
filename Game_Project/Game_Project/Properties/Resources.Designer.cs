@@ -103,16 +103,6 @@ namespace Game_Project.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap enemyLazer02 {
-            get {
-                object obj = ResourceManager.GetObject("enemyLazer02", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
         internal static System.Drawing.Bitmap Enemyspaceship {
             get {
                 object obj = ResourceManager.GetObject("Enemyspaceship", resourceCulture);
@@ -176,6 +166,16 @@ namespace Game_Project.Properties {
         internal static System.Drawing.Bitmap meteorSmall01 {
             get {
                 object obj = ResourceManager.GetObject("meteorSmall01", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap playerBullet {
+            get {
+                object obj = ResourceManager.GetObject("playerBullet", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

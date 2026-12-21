@@ -34,18 +34,19 @@
             // 
             // lblText
             // 
-            lblText.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblText.Location = new Point(311, 182);
+            lblText.Font = new Font("Showcard Gothic", 18F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            lblText.Location = new Point(311, 209);
             lblText.Name = "lblText";
-            lblText.Size = new Size(158, 29);
+            lblText.Size = new Size(325, 96);
             lblText.TabIndex = 0;
-            lblText.Text = "       Label";
+            lblText.Text = " Label";
+            lblText.Click += lblText_Click;
             // 
             // btnGo
             // 
             btnGo.DialogResult = DialogResult.OK;
             btnGo.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnGo.Location = new Point(311, 258);
+            btnGo.Location = new Point(311, 320);
             btnGo.Name = "btnGo";
             btnGo.Size = new Size(158, 48);
             btnGo.TabIndex = 1;

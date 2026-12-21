@@ -10,14 +10,15 @@ namespace Game_Project
         List<PictureBox> FireList = new List<PictureBox>();
 
         // Images ek hi baar load hongi, phir bar bar yahi use hongi
-        Image fireImg = Properties.Resources.Fire_;           // Fire nazar aaye to Fire likho
-        Image enemyFireImg1 = Properties.Resources.enemyLaser01;
-        Image enemyFireImg2 = Properties.Resources.enemyLazer02;
+ 
         Image rockImg1 = Properties.Resources.meteo01;
         Image rockImg2 = Properties.Resources.meteor02;
         Image rockImg3 = Properties.Resources.meteorSmall01;
 
         int fireDelay = 0;    // goli ke beech ka waqfa
+
+        Image fireImg = Properties.Resources.playerBullet;        // player ki goli
+        Image enemyFireImg = Properties.Resources.Fire_;           // enemy ki goli (dono enemy ki)
 
         // Dono enemy
         PictureBox enemyBlack;
@@ -56,8 +57,9 @@ namespace Game_Project
             this.DoubleBuffered = true;
             level = gameLevel;
             // Game shuru hote hi dono enemy bana kar form par lagao
-            enemyBlack = createEnemy(Properties.Resources.enemyBlack);
-            enemyBlue = createEnemy(Properties.Resources.enemyBlue);
+            myPlayer.Image = Properties.Resources.SpaceShip;
+            enemyBlack = createEnemy(Properties.Resources.Enemyspaceship);
+            enemyBlue = createEnemy(Properties.Resources.Enemyspaceship);
             this.Controls.Add(enemyBlack);
             this.Controls.Add(enemyBlue);
         }
@@ -268,11 +270,11 @@ namespace Game_Project
 
             if (isBlackLive)
             {
-                AddEnemyFire(enemyBlack, enemyFireImg1);   // black ki goli
+                AddEnemyFire(enemyBlack, enemyFireImg);
             }
             if (isBlueLive)
             {
-                AddEnemyFire(enemyBlue, enemyFireImg2);    // blue ki goli
+                AddEnemyFire(enemyBlue, enemyFireImg);
             }
         }
 

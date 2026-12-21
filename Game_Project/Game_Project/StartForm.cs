@@ -23,10 +23,15 @@ namespace Game_Project
 
             for (int level = 1; level <= 3; level++)
             {
-                LevelForm lf = new LevelForm(level);   // "Level 1  Go" wala form
-                lf.ShowDialog();
+                LevelForm lf = new LevelForm(level);
 
-                Form1 game = new Form1(level);         // asli game
+                if (lf.ShowDialog() != DialogResult.OK)    // X se band kiya to
+                {
+                    wonAll = false;
+                    break;                                 // game nahi chale ga, wapas start form
+                }
+
+                Form1 game = new Form1(level);
                 game.ShowDialog();
 
                 if (game.Won == false)                 // haar gayi to ruk jao

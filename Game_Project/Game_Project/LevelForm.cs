@@ -15,19 +15,43 @@ namespace Game_Project
             InitializeComponent();
             GameTheme.Apply(this);
 
+            lblText.Visible = false;       // purana label chhupao
+
+            GlowLabel glow = new GlowLabel();
+            glow.AutoSize = false;
+            glow.BackColor = Color.Transparent;
+            glow.Font = new Font("Segoe UI", 38f, FontStyle.Bold);
+
+            // Title ke neeche, Go button ke upar, bilkul beech mein
+            glow.Left = 0;
+            glow.Width = this.ClientSize.Width;
+            glow.Top = (int)(this.ClientSize.Height * 0.30);
+            glow.Height = (int)(this.ClientSize.Height * 0.38);
+
             if (level == 1)
             {
-                lblText.Text = "Level 1";
+                glow.Text = "LEVEL 1";
             }
             else
             {
-                lblText.Text = "Well done! You completed Level " + (level - 1) + "\nNow Level " + level;
+                glow.Text = "WELL DONE!\nLEVEL " + level;
             }
+
+            this.Controls.Add(glow);
+            glow.BringToFront();
+
+            // Go button bhi beech mein
+            btnGo.Left = (this.ClientSize.Width - btnGo.Width) / 2;
         }
 
         private void btnGo_Click(object sender, EventArgs e)
         {
             this.Close();      // form band, ab game khule ga
+        }
+
+        private void lblText_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

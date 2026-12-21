@@ -33,7 +33,7 @@
             // 
             // btnBack
             // 
-            btnBack.Location = new Point(273, 261);
+            btnBack.Location = new Point(296, 336);
             btnBack.Name = "btnBack";
             btnBack.Size = new Size(192, 43);
             btnBack.TabIndex = 1;
